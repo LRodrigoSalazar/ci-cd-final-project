@@ -45,7 +45,7 @@ spec:
   params:
     - name: args
       description: The arguments to pass to nose.
-      type: sting
+      type: string
       default: "-v"
   steps:
     - name: nosetest
